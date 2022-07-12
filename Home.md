@@ -48,7 +48,7 @@ Use the mana around you for potent effects. You may only charge a single effect 
 
 A basic fighting job that focuses on mental power to manipulate weaponry at will. Low defense, but decent damage and great versatility.
 
-# Job Skill: Telekinesis
+### Job Skill: Telekinesis
 Allows manipulation of weapons at range, being able to strike from unexpected angles.
 
 **Flying Blade:** Passively extends melee weapons to a fairly long range, with their damage slightly decaying with distance.
