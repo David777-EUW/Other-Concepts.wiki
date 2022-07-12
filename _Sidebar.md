@@ -1,23 +1,23 @@
-# [Militia](#Militia)
-# [Acolyte](#Acolyte)
-# [Gifted](#Gifted)
-# [Kinetist](#Kinetist)
-# [Janitor](#Janitor)
-# [Orator](#Orator)
+# [Militia](#militia)
+# [Acolyte](#acolyte)
+# [Gifted](#gifted)
+# [Kinetist](#kinetist)
+# [Janitor](#janitor)
+# [Orator](#orator)
 
-# [Heretic](#Heretic)
+# [Heretic](#heretic)
 Requires: Acolyte
-# [Knight Errant](#Knight_Errant)
+# [Knight Errant](#knight-errant)
 Requires: Militia
-# [Brigand](#Brigand)
+# [Brigand](#brigand)
 Requires: Militia
-# [Marshal](#Marshal)
+# [Marshal](#marshal)
 Requires: Militia
 
-# [Paladin](#Paladin)
+# [Paladin](#paladin)
 Requires: Acolyte + Militia
-# [Mystic](#Mystic)
+# [Mystic](#mystic)
 Requires: Acolyte + Kinetist
 
-# [Blackguard](#Blackguard)
+# [Blackguard](#blackguard)
 Requires: Heretic + Knight Errant
